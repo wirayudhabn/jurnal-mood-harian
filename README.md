@@ -76,13 +76,7 @@
 ## 👥 Anggota Tim
 
 * **I Putu Wirayudha Brahmananda** — `2401020059`
-  * Project Lead & Integration Engineer
-  * Manajemen Proyek, SRS/SDS, Integrasi System & API Documentation
 
 * **I Putu Adi Saputra** — `2401020041`
-  * Backend & API Engineer
-  * Database NoSQL, RESTful API Development (Dashboard & POS), Auth (JWT), Unit Testing
 
 * **I Ketut Angga Saputra** — `2401020053`
-  * Frontend Engineer
-  * React.js UI Component (Dashboard Admin & POS Kasir), State Management, Konsumsi API & UX
