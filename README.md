@@ -47,6 +47,18 @@
    flutter run
    ```
 
+5. **Untuk menggunakan fitur analisis AI**, jalankan dengan API key DeepSeek:
+   ```bash
+   flutter run -d emulator-5554 --dart-define="API_KEY=API_KEY_DEEPSEEK"
+   ```
+
+   Ganti `API_KEY_DEEPSEEK` dengan API key dari platform DeepSeek. Jangan menulis API key langsung di kode atau mengunggahnya ke GitHub.
+
+   Secara default, aplikasi menggunakan endpoint `https://api.deepseek.com/chat/completions` dan model `deepseek-chat`. Untuk layanan lain, gunakan opsi:
+   ```bash
+   flutter run --dart-define="API_KEY=API_KEY" --dart-define="API_URL=https://url-api-anda/chat/completions" --dart-define="API_MODEL=nama-model"
+   ```
+
 *(Opsional)* Untuk menguji tampilan grafik dengan cepat, Anda dapat menyalin isi file `docs/contoh_data.csv` lalu menekan ikon **Import** (panah atas) pada tab **Riwayat** di dalam aplikasi.
 
 ---
@@ -63,6 +75,14 @@
 
 ## 👥 Anggota Tim
 
-* **Orang 1** — [Nama Lengkap / Username GitHub]
-* **Orang 2** — [Nama Lengkap / Username GitHub]
-* **Orang 3** — [Nama Lengkap / Username GitHub]
+* **I Putu Wirayudha Brahmananda** — `2401020059`
+  * Project Lead & Integration Engineer
+  * Manajemen Proyek, SRS/SDS, Integrasi System & API Documentation
+
+* **I Putu Adi Saputra** — `2401020041`
+  * Backend & API Engineer
+  * Database NoSQL, RESTful API Development (Dashboard & POS), Auth (JWT), Unit Testing
+
+* **I Ketut Angga Saputra** — `2401020053`
+  * Frontend Engineer
+  * React.js UI Component (Dashboard Admin & POS Kasir), State Management, Konsumsi API & UX
